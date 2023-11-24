@@ -44,17 +44,18 @@ MULTIPLE BAR MECHANISM
 ![WhatsApp Image 2023-11-24 at 20 24 54_f72baa24](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a1eb8bbd-5408-46b6-9173-4f77f2aa0e6b)
 
 
-## RECIPROCATING AND SLIDER CRANK MECHANISM
+## RECIPROCATING,WITHWORKH AND SLIDER CRANK MECHANISM
 
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/2adae327-e6d0-4cd8-90f6-c5c8c1d32320)
 
-## COMPLETE CIRCUIT
-
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/ee936cbb-e557-4880-a83c-97f2989872d7)
 
 ## ROPE AND PULLEY MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/80a846bc-2df6-4358-a2c7-280b9b972cce)
 
+
+## COMPLETE CIRCUIT
+
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/0c3e1d91-21bd-4161-b664-d75213fac15c)
 
 
 
