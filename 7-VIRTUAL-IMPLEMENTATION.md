@@ -30,6 +30,9 @@ MULTIPLE BAR MECHANISM
 
 5 ROPE PULLEY
 
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/17c78dc9-2480-4d3f-9ea8-8e601e1f4821)
+
+
 6 FINAL FLOWCHART
 
 ![WhatsApp Image 2023-11-24 at 20 19 39_bc853c27](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/1d7ee6fc-6c68-4b96-92c0-26c8a8e42b95)
