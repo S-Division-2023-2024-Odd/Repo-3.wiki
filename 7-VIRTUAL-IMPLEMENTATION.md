@@ -3,6 +3,10 @@ MULTIPLE BAR MECHANISM
 ![WhatsApp Image 2023-11-24 at 20 35 04_d106e6a6](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a4aa10d2-4411-4cf0-8999-39cff31af69f)
 
 ## 3D PARTS
+MULTIPLE BAR MECHANISM
+
+![Screenshot 2023-11-24 210209](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/6c28c715-aa6d-4814-b812-deaddd98f249)
+
 
 ## ASSEMBLED MECHANISMS
 
@@ -29,5 +33,9 @@ MULTIPLE BAR MECHANISM
 
 
 ## CIRCUIT DIAGRAM
+MULTIPLE BAR MECHANISM
+
+![WhatsApp Image 2023-11-24 at 20 24 54_f72baa24](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a1eb8bbd-5408-46b6-9173-4f77f2aa0e6b)
+
 
 ## BILL OF MATERIALS
