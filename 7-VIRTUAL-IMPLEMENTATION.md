@@ -1,10 +1,32 @@
 ## 2D PARTS
+MULTIPLE BAR MECHANISM
+![WhatsApp Image 2023-11-24 at 20 35 04_d106e6a6](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a4aa10d2-4411-4cf0-8999-39cff31af69f)
 
 ## 3D PARTS
 
 ## ASSEMBLED MECHANISMS
 
 ## FLOWCHART
+1 SLIDER CRANK 
+
+![WhatsApp Image 2023-11-24 at 19 51 01_641cf6ab](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/f881bbce-ff96-43ed-89f8-0e723e91a702)
+
+2 MULTIPLE BAR 
+
+![WhatsApp Image 2023-11-24 at 19 51 01_6ebfae15](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/8e38d28c-ca2b-481e-90d3-c4efada37648)
+
+3 WHITWORTH 
+
+![WhatsApp Image 2023-11-24 at 19 51 01_47162cf0](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/67a5ad6e-3efd-48d3-a381-2c154424d21e)
+
+4 RECIPROCATING
+
+5 ROPE PULLEY
+
+6 FINAL FLOWCHART
+
+![WhatsApp Image 2023-11-24 at 20 19 39_bc853c27](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/1d7ee6fc-6c68-4b96-92c0-26c8a8e42b95)
+
 
 ## CIRCUIT DIAGRAM
 
