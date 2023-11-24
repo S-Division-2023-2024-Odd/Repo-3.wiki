@@ -52,6 +52,10 @@ MULTIPLE BAR MECHANISM
 
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/ee936cbb-e557-4880-a83c-97f2989872d7)
 
+## ROPE AND PULLEY MECHANISM
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/80a846bc-2df6-4358-a2c7-280b9b972cce)
+
+
 
 
 ## BILL OF MATERIALS
