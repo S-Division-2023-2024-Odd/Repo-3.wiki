@@ -44,6 +44,11 @@ MULTIPLE BAR MECHANISM
 ![WhatsApp Image 2023-11-24 at 20 24 54_f72baa24](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a1eb8bbd-5408-46b6-9173-4f77f2aa0e6b)
 
 
+## RECIPROCATING MECHANISM
+
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/2adae327-e6d0-4cd8-90f6-c5c8c1d32320)
+
+
 ## BILL OF MATERIALS
 
 ![Screenshot 2023-11-24 213056](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/b8fa7e48-686e-461d-aba9-5e81fb2188cf)
