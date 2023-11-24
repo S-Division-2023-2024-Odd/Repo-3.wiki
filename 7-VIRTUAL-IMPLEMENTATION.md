@@ -45,3 +45,5 @@ MULTIPLE BAR MECHANISM
 
 
 ## BILL OF MATERIALS
+
+![Screenshot 2023-11-24 213056](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/b8fa7e48-686e-461d-aba9-5e81fb2188cf)
