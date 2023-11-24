@@ -9,6 +9,12 @@ MULTIPLE BAR MECHANISM
 
 
 ## ASSEMBLED MECHANISMS
+MULTIPLE BAR MECHANISM
+
+![Screenshot 2023-11-24 210630](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/db1a6d1c-7207-4cc9-bdf0-61ef92a4bd44)
+
+![Screenshot 2023-11-24 211427](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/4a6b6c0a-aeb7-4869-a6c0-eaaf655a6f60)
+
 
 ## FLOWCHART
 1 SLIDER CRANK 
