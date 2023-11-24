@@ -48,6 +48,11 @@ MULTIPLE BAR MECHANISM
 
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/2adae327-e6d0-4cd8-90f6-c5c8c1d32320)
 
+## COMPLETE CIRCUIT
+
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/ee936cbb-e557-4880-a83c-97f2989872d7)
+
+
 
 ## BILL OF MATERIALS
 
