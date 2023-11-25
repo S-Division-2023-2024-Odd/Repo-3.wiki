@@ -3,6 +3,10 @@ MULTIPLE BAR MECHANISM
 
 ![WhatsApp Image 2023-11-24 at 20 35 04_d106e6a6](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a4aa10d2-4411-4cf0-8999-39cff31af69f)
 
+SLIDER CRANK MECHANISM
+![IMG_20231125_145435](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/1df4d210-098a-432e-a154-5cf410809963)
+
+
 ## 3D PARTS
 MULTIPLE BAR MECHANISM
 
@@ -36,6 +40,8 @@ SLIDER CRANK MECHANISM
 
 
 WITHWORKH MECHANISM
+
+
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/e264d727-9c4f-4510-92ef-10a16e6a05bb)
 
 
