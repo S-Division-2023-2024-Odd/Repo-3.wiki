@@ -83,4 +83,27 @@ MULTIPLE BAR MECHANISM
 
 ## BILL OF MATERIALS
 
+ROPE PULLEY 
+
+![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
+
+WHITWORTH
+![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
+
+
+MULTIPLE BAR
+
+![Screenshot 2023-11-25 080207](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679445eb-33a9-45b3-a0dc-57505ecb9409)
+
+SLIDER CRANK
+
+![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
+
+
+RECIPROCATING
+
+![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
+
+
+
 ![Screenshot 2023-11-24 213056](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/b8fa7e48-686e-461d-aba9-5e81fb2188cf)
