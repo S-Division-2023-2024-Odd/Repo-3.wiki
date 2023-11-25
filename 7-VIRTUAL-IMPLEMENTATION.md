@@ -9,7 +9,8 @@ SLIDER CRANK MECHANISM
 
 
 RECIPROCATING MECHANISM
-![IMG_20231125_161458](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/37815cc6-bc8a-4595-ad38-5e27a1583488)
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/19516543-bab8-4db4-819e-03a6214d0e3a)
+
 
 
 
