@@ -9,6 +9,8 @@ SLIDER CRANK MECHANISM
 
 
 RECIPROCATING MECHANISM
+
+
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/19516543-bab8-4db4-819e-03a6214d0e3a)
 
 
@@ -53,6 +55,11 @@ WITHWORKH MECHANISM
 
 
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/e264d727-9c4f-4510-92ef-10a16e6a05bb)
+
+RECIPROCATING MECHANISM
+
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/65b7de58-efdf-43fb-b276-0ff10ed4ae32)
+
 
 
 
