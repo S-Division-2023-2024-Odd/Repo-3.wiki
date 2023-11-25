@@ -56,7 +56,8 @@ MULTIPLE BAR MECHANISM
 
 6 FINAL FLOWCHART
 
-![WhatsApp Image 2023-11-24 at 20 19 39_bc853c27](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/1d7ee6fc-6c68-4b96-92c0-26c8a8e42b95)
+![Screenshot 2023-11-25 075418](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/3319676a-c830-4e98-bea3-6a8324dfb35c)
+
 
 
 ## CIRCUIT DIAGRAM
