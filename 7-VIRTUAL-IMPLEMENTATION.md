@@ -88,6 +88,7 @@ ROPE PULLEY
 ![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
 
 WHITWORTH
+
 ![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
 
 
@@ -104,6 +105,6 @@ RECIPROCATING
 
 ![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
 
-
+BILL OF MATERIALS
 
 ![Screenshot 2023-11-24 213056](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/b8fa7e48-686e-461d-aba9-5e81fb2188cf)
