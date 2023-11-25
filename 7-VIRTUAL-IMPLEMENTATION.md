@@ -130,7 +130,17 @@ MULTIPLE BAR
 
 SLIDER CRANK
 
-![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
+|SL.NO|PARTS NAME|NAME OF CONSUMABLE|SPECIFICATION|QTY|FABRICATION PROCESS IF NEEDED|
+--|--|--|--|--|--
+1|BASE|Acrylic sheet|2ft*2ft|1|laser cutting and bending|
+2|ARDUINO MEGA 2560|Off the shalf(OTS)component|mega 2560|1|- |
+3|BREAD BOARD|Off the shalf(OTS)component|175mm*67mm*8mm|1|- |
+4|DC MOTOR|Off the shalf(OTS)component|12V|1| -|-|
+6|JUMPER WIRES|Off the shalf(OTS)component|Male to male and female to male|12| -|
+7|RESISTOR|Off the shalf(OTS)component|-|1|-|
+8|NUTS|Off the shalf(OTS)component|4mm*6mm|-|-|
+
+
 
 
 RECIPROCATING
@@ -142,6 +152,7 @@ RECIPROCATING
 4|DC MOTOR|Off the shalf(OTS)component|12V|1| -|-|
 6|JUMPER WIRES|Off the shalf(OTS)component|Male to male and female to male|12| -|
 7|RESISTOR|Off the shalf(OTS)component|-|1|-|
+8|
 
 
 
