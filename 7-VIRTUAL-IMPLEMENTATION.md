@@ -12,13 +12,13 @@ MULTIPLE BAR MECHANISM
 ROPE AND PULLEY MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/878dba89-3c52-425b-b879-7e9466b0d2b8)
 
-## RECIPROCATING MECHANISM
+RECIPROCATING MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/88bae153-c710-49ef-9ff5-ba1e160c53bd)
 
-## SLIDER CRANK MECHANISM
+SLIDER CRANK MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/6cc35ec4-ad8e-4828-abb5-68338c2dd34e)
 
-## WITHWORKH MECHANISM
+WITHWORKH MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/45b4c174-64a2-4d60-8202-2212b0052779)
 
 
@@ -29,6 +29,13 @@ MULTIPLE BAR MECHANISM
 ![Screenshot 2023-11-24 210630](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a9b0dbc4-26cd-4fdd-ae5f-911039bad990)
 
 ![Screenshot 2023-11-24 211427](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/f402508d-3581-495a-8f5d-55463e68e5d2)
+
+SLIDER CRANK MECHANISM
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/b62845af-a6e0-45f6-a2cc-de358f77c334)
+
+WITHWORKH MECHANISM
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/e264d727-9c4f-4510-92ef-10a16e6a05bb)
+
 
 
 ## FLOWCHART
