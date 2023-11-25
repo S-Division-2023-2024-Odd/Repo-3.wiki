@@ -126,7 +126,7 @@ RECIPROCATING
 1|BASE|Acrylic sheet|2ft*2ft|1|laser cutting and bending|
 2|ARDUINO MEGA 2560|Off the shalf(OTS)component|mega 2560|1|- |
 3|BREAD BOARD|Off the shalf(OTS)component|175mm*67mm*8mm|1|- |
-4|DC MOTOR|Off the shalf(OTS)component|12V|1| |-|
+4|DC MOTOR|Off the shalf(OTS)component|12V|1| -|-|
 6|JUMPER WIRES|Off the shalf(OTS)component|Male to male and female to male|12| -|
 7|RESISTOR|Off the shalf(OTS)component|-|1|-|
 
