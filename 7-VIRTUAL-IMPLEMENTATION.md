@@ -6,8 +6,12 @@ MULTIPLE BAR MECHANISM
 MULTIPLE BAR MECHANISM
 
 ![Screenshot 2023-11-24 210209](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/6c28c715-aa6d-4814-b812-deaddd98f249)
+
 ROPE AND PULLEY MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/878dba89-3c52-425b-b879-7e9466b0d2b8)
+
+## RECIPROCATING MECHANISM
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/88bae153-c710-49ef-9ff5-ba1e160c53bd)
 
 
 
