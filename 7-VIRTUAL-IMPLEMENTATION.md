@@ -136,7 +136,7 @@ RECIPROCATING
 7|RESISTOR|Off the shalf(OTS)component|-|1|-|
 
 
-![Screenshot 2023-11-25 080157](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/679ecd47-41b1-4573-b88f-079fa1a64496)
+
 
 BILL OF MATERIALS
 
