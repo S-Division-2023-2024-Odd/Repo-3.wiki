@@ -61,8 +61,9 @@ WITHWORKH MECHANISM
 
 RECIPROCATING MECHANISM
 
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/65b7de58-efdf-43fb-b276-0ff10ed4ae32)
+![Screenshot 2024-01-10 170722](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/af47eedb-7d24-4bee-bb09-55d24a68d923)
 
+![Screenshot 2024-01-10 170733](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/c98e6489-c3dc-4d04-8412-775b97230a85)
 
 
 
