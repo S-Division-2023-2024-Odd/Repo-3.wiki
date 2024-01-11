@@ -60,11 +60,17 @@ WITHWORKH MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/e264d727-9c4f-4510-92ef-10a16e6a05bb)
 
 RECIPROCATING MECHANISM
+![6 VIRTUAL IMPLEMENTATION · S-Division-2023-2024-Odd_Repo-2 Wiki — Mozilla Firefox 10-01-2024 06_54_23 PM](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/3ea6edab-5fd3-45fc-9e9a-813f2df0fcc7)
 
 ![Screenshot 2024-01-10 170722](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/af47eedb-7d24-4bee-bb09-55d24a68d923)
 
 ![Screenshot 2024-01-10 170733](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/c98e6489-c3dc-4d04-8412-775b97230a85)
+ROPE PULLEY 
 
+
+
+![pulley](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/e8b42abb-9e5a-4050-b82f-04922c46b4fb)
+![Screenshot 2024-01-10 at 18-55-05 6 VIRTUAL IMPLEMENTATION · S-Division-2023-2024-Odd_Repo-2 Wiki](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/a31c5293-e4b7-4a96-a87b-b651cd0634cb)
 
 
 ## FLOWCHART
