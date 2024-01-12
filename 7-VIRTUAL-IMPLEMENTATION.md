@@ -71,6 +71,10 @@ ROPE PULLEY
 
 ![Screenshot 2024-01-10 at 18-55-05 6 VIRTUAL IMPLEMENTATION · S-Division-2023-2024-Odd_Repo-2 Wiki](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/a31c5293-e4b7-4a96-a87b-b651cd0634cb)
 
+## ASSEMBLY 
+
+![WhatsApp Image 2024-01-11 at 18 29 25_a1a91567](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/5a143d70-1c2e-4c5f-834b-55dacd9937db)
+
 
 ## FLOWCHART
 1 SLIDER CRANK 
