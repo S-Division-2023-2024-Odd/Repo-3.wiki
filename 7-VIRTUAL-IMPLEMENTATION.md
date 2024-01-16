@@ -182,5 +182,7 @@ BILL OF MATERIALS
 6|JUMPER WIRES|Off the shalf(OTS)component|Male to male and female to male and female to female|60| -|
 7|RESISTOR|Off the shalf(OTS)component|-|1|-|
 8|4|Servo motor|Off the shalf(OTS)component|12V|2| -|-|
-9|Nuts an bolts||6mm|3| -|-|
+9|Nuts an bolts||6mm
+5mm
+|3| -|-|
 
