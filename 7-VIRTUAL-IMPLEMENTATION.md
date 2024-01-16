@@ -173,3 +173,14 @@ RECIPROCATING MECHANISM
 BILL OF MATERIALS
 
 ![Screenshot 2023-11-24 213056](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/b8fa7e48-686e-461d-aba9-5e81fb2188cf)
+|SL.NO|PARTS NAME|NAME OF CONSUMABLE|SPECIFICATION|QTY|FABRICATION PROCESS IF NEEDED|
+--|--|--|--|--|--
+1|BASE|Acrylic sheet|2ft*2ft|1|laser cutting and bending|
+2|ARDUINO MEGA 2560|Off the shalf(OTS)component|mega 2560|1|- |
+3|BREAD BOARD|Off the shalf(OTS)component|175mm*67mm*8mm|1|- |
+4|DC MOTOR|Off the shalf(OTS)component|12V|3| -|-|
+6|JUMPER WIRES|Off the shalf(OTS)component|Male to male and female to male and female to female|60| -|
+7|RESISTOR|Off the shalf(OTS)component|-|1|-|
+8|4|Servo motor|Off the shalf(OTS)component|12V|2| -|-|
+9|Nuts an bolts||6mm|3| -|-|
+
