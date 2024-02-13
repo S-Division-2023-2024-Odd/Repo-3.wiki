@@ -1,4 +1,4 @@
-## 2D PARTS
+## 6.0 2D PARTS
 MULTIPLE BAR MECHANISM
 
 ![WhatsApp Image 2023-11-24 at 20 35 04_d106e6a6](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a4aa10d2-4411-4cf0-8999-39cff31af69f)
@@ -71,9 +71,25 @@ ROPE PULLEY
 
 ![Screenshot 2024-01-10 at 18-55-05 6 VIRTUAL IMPLEMENTATION · S-Division-2023-2024-Odd_Repo-2 Wiki](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/a31c5293-e4b7-4a96-a87b-b651cd0634cb)
 
-## ASSEMBLY 
 
-![WhatsApp Image 2024-01-11 at 18 29 25_a1a91567](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/5a143d70-1c2e-4c5f-834b-55dacd9937db)
+## CIRCUIT DIAGRAM
+MULTIPLE BAR MECHANISM
+
+![WhatsApp Image 2023-11-24 at 20 24 54_f72baa24](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a1eb8bbd-5408-46b6-9173-4f77f2aa0e6b)
+
+
+## RECIPROCATING,WITHWORKH AND SLIDER CRANK MECHANISM
+
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/2adae327-e6d0-4cd8-90f6-c5c8c1d32320)
+
+
+## ROPE AND PULLEY MECHANISM
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/80a846bc-2df6-4358-a2c7-280b9b972cce)
+
+
+## COMPLETE CIRCUIT
+
+![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/0c3e1d91-21bd-4161-b664-d75213fac15c)
 
 
 ## FLOWCHART
@@ -105,24 +121,8 @@ ROPE PULLEY
 
 
 
-## CIRCUIT DIAGRAM
-MULTIPLE BAR MECHANISM
-
-![WhatsApp Image 2023-11-24 at 20 24 54_f72baa24](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a1eb8bbd-5408-46b6-9173-4f77f2aa0e6b)
 
 
-## RECIPROCATING,WITHWORKH AND SLIDER CRANK MECHANISM
-
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/2adae327-e6d0-4cd8-90f6-c5c8c1d32320)
-
-
-## ROPE AND PULLEY MECHANISM
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/80a846bc-2df6-4358-a2c7-280b9b972cce)
-
-
-## COMPLETE CIRCUIT
-
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/0c3e1d91-21bd-4161-b664-d75213fac15c)
 
 
 
@@ -185,4 +185,9 @@ BILL OF MATERIALS
 9|Nuts an bolts||6mm
 5mm
 |3| -|-|
+
+
+## ASSEMBLY 
+
+![WhatsApp Image 2024-01-11 at 18 29 25_a1a91567](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/5a143d70-1c2e-4c5f-834b-55dacd9937db)
 
