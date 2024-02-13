@@ -19,7 +19,7 @@ RECIPROCATING MECHANISM
 
 
 
-## 3D PARTS
+## 6.1 3D PARTS
 MULTIPLE BAR MECHANISM
 
 ![Screenshot 2023-11-24 210209](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/6c28c715-aa6d-4814-b812-deaddd98f249)
@@ -72,7 +72,7 @@ ROPE PULLEY
 ![Screenshot 2024-01-10 at 18-55-05 6 VIRTUAL IMPLEMENTATION · S-Division-2023-2024-Odd_Repo-2 Wiki](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/a31c5293-e4b7-4a96-a87b-b651cd0634cb)
 
 
-## CIRCUIT DIAGRAM
+## 6.2 CIRCUIT DIAGRAM
 MULTIPLE BAR MECHANISM
 
 ![WhatsApp Image 2023-11-24 at 20 24 54_f72baa24](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/a1eb8bbd-5408-46b6-9173-4f77f2aa0e6b)
@@ -92,7 +92,7 @@ MULTIPLE BAR MECHANISM
 ![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/0c3e1d91-21bd-4161-b664-d75213fac15c)
 
 
-## FLOWCHART
+## 6.3 FLOWCHART
 1 SLIDER CRANK 
 
 ![WhatsApp Image 2023-11-24 at 19 51 01_641cf6ab](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/f881bbce-ff96-43ed-89f8-0e723e91a702)
@@ -126,7 +126,7 @@ MULTIPLE BAR MECHANISM
 
 
 
-## BILL OF MATERIALS
+## 6.4 BILL OF MATERIALS
 
 ROPE PULLEY MECHANISM
 
@@ -186,8 +186,13 @@ BILL OF MATERIALS
 5mm
 |3| -|-|
 
+## 6.5 MECHANISMS AND RESOURCE SPECIFICATIONS
 
-## ASSEMBLY 
+![WhatsApp Image 2024-01-17 at 6 24 37 PM](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147514447/20b3925b-cf92-4968-8b50-0b970b40f030)
+
+
+
+## 6.6 3D MODEL ASSEMBLY 
 
 ![WhatsApp Image 2024-01-11 at 18 29 25_a1a91567](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/5a143d70-1c2e-4c5f-834b-55dacd9937db)
 
