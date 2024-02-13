@@ -86,7 +86,8 @@ MULTIPLE BAR MECHANISM , SLIDER CRANK MECHANISM
 
 ## COMPLETE CIRCUIT
 
-![image](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147521864/0c3e1d91-21bd-4161-b664-d75213fac15c)
+![Screenshot 2024-02-13 120229](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/072ed2af-bbe1-4e33-85ca-3c315fc1b02c)
+
 
 
 ## 6.3 FLOWCHART
