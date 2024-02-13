@@ -190,12 +190,11 @@ BILL OF MATERIALS
 
 
 
+![WhatsApp Image 2024-02-13 at 12 09 54_e0eb3180](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/31b1bf43-94a8-4037-ab63-b3ba1e4083a5)
+
+
+
 ## 6.6 3D MODEL ASSEMBLY 
 
 ![WhatsApp Image 2024-01-11 at 18 29 25_a1a91567](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/5a143d70-1c2e-4c5f-834b-55dacd9937db)
 
-## 6.7 MOTOR SIZING AND ADAPTER SIZING
-
-
-
-![WhatsApp Image 2024-02-13 at 12 09 54_e0eb3180](https://github.com/S-Division-2023-2024-Odd/Repo-3/assets/147527203/31b1bf43-94a8-4037-ab63-b3ba1e4083a5)
